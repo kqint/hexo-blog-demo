@@ -3434,6 +3434,12 @@ figure.highlight pre .javascript .function {
   font-weight: 500;
   font-size: 1.57em;
 }
+#aside-content .card-info .author-info-name a {
+  color: var(--font-color);
+}
+#aside-content .card-info .author-info-name a:hover {
+  color: #49b1f5;
+}
 #aside-content .card-info .author-info-description {
   margin-top: -0.42em;
 }
@@ -3822,6 +3828,11 @@ figure.highlight pre .javascript .function {
   width: 110px;
   height: 110px;
   border-radius: 70px;
+}
+.avatar-img a {
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 .avatar-img img {
   width: 100%;
